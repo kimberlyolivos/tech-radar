@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:33:31.378861+00:00",
+ "updated": "2026-12-31T19:37:11.770972+00:00",
  "status": [
   {
    "source": "Hacker News",
@@ -9,62 +9,62 @@
   {
    "source": "TechCrunch",
    "ok": true,
-   "new": 10
+   "new": 5
   },
   {
    "source": "The Verge",
    "ok": true,
-   "new": 10
+   "new": 4
   },
   {
    "source": "Ars Technica",
    "ok": true,
-   "new": 5
+   "new": 2
   },
   {
    "source": "Wired",
    "ok": true,
-   "new": 7
+   "new": 10
   },
   {
    "source": "MIT Technology Review",
    "ok": true,
-   "new": 3
+   "new": 1
   },
   {
    "source": "Engadget",
    "ok": true,
-   "new": 16
+   "new": 7
   },
   {
    "source": "9to5Google",
    "ok": true,
-   "new": 13
+   "new": 2
   },
   {
    "source": "9to5Mac",
    "ok": true,
-   "new": 19
+   "new": 10
   },
   {
    "source": "Hugging Face Blog",
    "ok": true,
-   "new": 21
+   "new": 23
   },
   {
    "source": "OpenAI",
    "ok": true,
-   "new": 9
+   "new": 11
   },
   {
    "source": "Google DeepMind",
    "ok": true,
-   "new": 26
+   "new": 28
   },
   {
    "source": "Google AI",
    "ok": true,
-   "new": 11
+   "new": 12
   },
   {
    "source": "VentureBeat AI",
@@ -83,6 +83,582 @@
   }
  ],
  "items": [
+  {
+   "id": "a1e8725328a24e73",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "TechCrunch",
+   "category": "general",
+   "published": "2026-12-31T19:27:58+00:00"
+  },
+  {
+   "id": "0a70bc0c5bc6ba3c",
+   "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+   "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+   "summary": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T19:26:08+00:00"
+  },
+  {
+   "id": "0cb1bc3a7bb958b7",
+   "title": "What made California storms bad enough to postpone the Rose Parade",
+   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern…",
+   "source": "The Verge",
+   "category": "general",
+   "published": "2026-12-31T19:24:54+00:00"
+  },
+  {
+   "id": "8827a8c8d7e24a45",
+   "title": "Honor confirms its wide foldable will debut at MWC 2027",
+   "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+   "summary": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…",
+   "source": "9to5Google",
+   "category": "general",
+   "published": "2026-12-31T19:09:24+00:00"
+  },
+  {
+   "id": "d4ba8511066dbccf",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments: 63",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T19:00:34+00:00"
+  },
+  {
+   "id": "c57f99f01f8ac262",
+   "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+   "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
+   "summary": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T18:42:12+00:00"
+  },
+  {
+   "id": "90f724a692a382dd",
+   "title": "River-1-Base (2.66T-parameter open-weight model)",
+   "url": "https://river.ai/river-1-base",
+   "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 3 # Comments: 1",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T18:35:42+00:00"
+  },
+  {
+   "id": "063d60a970fee107",
+   "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+   "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
+   "summary": "Disney pulled its official Star Wars app for iPhone and iPad from the US App Store on New Year’s Eve. The Android version is also gone from Google Play. Disney hasn’t publicly explained why it retired the app. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T18:31:52+00:00"
+  },
+  {
+   "id": "787488f77b6ecc35",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch",
+   "category": "general",
+   "published": "2026-12-31T18:30:00+00:00"
+  },
+  {
+   "id": "5f9823284ac34b11",
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+   "source": "TechCrunch",
+   "category": "general",
+   "published": "2026-12-31T18:13:23+00:00"
+  },
+  {
+   "id": "d73b335c26e5a492",
+   "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+   "url": "https://packages.ubuntu.com/",
+   "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 57 # Comments: 21",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T18:04:40+00:00"
+  },
+  {
+   "id": "12ae03b2b92a112a",
+   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts…",
+   "source": "MarkTechPost",
+   "category": "ia",
+   "published": "2026-12-31T17:58:14+00:00"
+  },
+  {
+   "id": "c46aacd112d79a18",
+   "title": "5 free diagnostic apps any PC owner can use",
+   "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+   "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T17:45:00+00:00"
+  },
+  {
+   "id": "e9123203131f0022",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "url": "https://awfulaitools.com/blog",
+   "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 314 # Comments: 135",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T17:22:05+00:00"
+  },
+  {
+   "id": "dd440ffd26821c72",
+   "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+   "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
+   "summary": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T17:10:35+00:00"
+  },
+  {
+   "id": "0da21465f344116e",
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 86 # Comments: 20",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T16:39:45+00:00"
+  },
+  {
+   "id": "f276823a4d4fb4f1",
+   "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers…",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T16:22:24+00:00"
+  },
+  {
+   "id": "6afc0a07b9903003",
+   "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+   "source": "TechCrunch",
+   "category": "general",
+   "published": "2026-12-31T16:10:00+00:00"
+  },
+  {
+   "id": "2140681fa1f8cb99",
+   "title": "Apple Card is moving to Chase soon, here’s what we know",
+   "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+   "summary": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24 months. Here’s everything we know about what this transition means for Apple…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T16:08:00+00:00"
+  },
+  {
+   "id": "1fb356d0c2b76d7c",
+   "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+   "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
+   "summary": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T16:07:38+00:00"
+  },
+  {
+   "id": "2e54891968f1217a",
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+   "source": "TechCrunch",
+   "category": "general",
+   "published": "2026-12-31T16:00:00+00:00"
+  },
+  {
+   "id": "94bac7b6761c795e",
+   "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+   "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+   "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T15:45:00+00:00"
+  },
+  {
+   "id": "23ded265a434aa0c",
+   "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+   "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
+   "summary": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T15:25:28+00:00"
+  },
+  {
+   "id": "3fc130e1fa57935b",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 196 # Comments: 193",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T15:09:24+00:00"
+  },
+  {
+   "id": "4ec137916908a673",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 995 # Comments: 361",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T15:01:25+00:00"
+  },
+  {
+   "id": "8d5575f9ddfe3214",
+   "title": "Niri 26.12 Released",
+   "url": "https://lwn.net/Articles/1117144/",
+   "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 124 # Comments: 66",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T14:58:42+00:00"
+  },
+  {
+   "id": "43c42d3a65ea9d62",
+   "title": "Home Assistant, beyond the light switch",
+   "url": "https://dr-knz.net/ha/",
+   "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 98 # Comments: 54",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T14:51:14+00:00"
+  },
+  {
+   "id": "7d747892f22d3741",
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 259 # Comments: 184",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T14:48:13+00:00"
+  },
+  {
+   "id": "67630cc3e8d1f81c",
+   "title": "iPhone users now getting new payout from $95 million Siri settlement",
+   "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+   "summary": "Earlier this year, eligible Apple users began receiving payouts from a $95 million Siri privacy settlement. Now today, a second round of smaller payments is rolling out to those same users. Here are the details. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T14:25:16+00:00"
+  },
+  {
+   "id": "e6226fb8fa7ba6dc",
+   "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
+   "url": "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/",
+   "summary": "The problem with most New Year’s resolutions is that they’re designed for a version of January where you have plenty of time. Then school starts again, the first meeting gets moved up, and the water bottle you meant to take with you is still sitting by the sink. If drinking…",
+   "source": "9to5Google",
+   "category": "general",
+   "published": "2026-12-31T14:15:00+00:00"
+  },
+  {
+   "id": "bd1241982bca9d5f",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 177 # Comments: 107",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T14:04:36+00:00"
+  },
+  {
+   "id": "8702146b580b6c42",
+   "title": "9,502 programming languages in one self-reproducing loop",
+   "url": "https://ghuntley.com/quine/",
+   "summary": "Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 126 # Comments: 89",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T13:55:13+00:00"
+  },
+  {
+   "id": "d6e8ed55000efa49",
+   "title": "Unrequested \"safety\" changes by Claude",
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+   "summary": "Article URL: https://claude-safety-audit.hambonethewise.workers.dev Comments URL: https://news.ycombinator.com/item?id=51132673 Points: 99 # Comments: 26",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T13:49:01+00:00"
+  },
+  {
+   "id": "6fe74c3964eeaae8",
+   "title": "9to5Mac Product of the Year: iPhone Duo",
+   "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo/",
+   "summary": "Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and determine what stood out above the rest. Here’s why we’ve decided to crown the iPhone Duo as this…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T13:42:15+00:00"
+  },
+  {
+   "id": "99db27cac56c5735",
+   "title": "Every browser has to add this privacy switch in 2027",
+   "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+   "summary": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T13:15:00+00:00"
+  },
+  {
+   "id": "1881e8578803d643",
+   "title": "Maybe We're All a Bit Liable?",
+   "url": "https://leejo.github.io/2026/12/31/liability/",
+   "summary": "Article URL: https://leejo.github.io/2026/12/31/liability/ Comments URL: https://news.ycombinator.com/item?id=51132243 Points: 98 # Comments: 57",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T13:07:42+00:00"
+  },
+  {
+   "id": "32b8cd412efef1f7",
+   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+   "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+   "source": "Ars Technica",
+   "category": "general",
+   "published": "2026-12-31T13:00:55+00:00"
+  },
+  {
+   "id": "df54759295f01510",
+   "title": "2026: a year in art on The Verge",
+   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed…",
+   "source": "The Verge",
+   "category": "general",
+   "published": "2026-12-31T13:00:00+00:00"
+  },
+  {
+   "id": "740b2f0462c8b116",
+   "title": "Google picked the wrong year to try premium laptops again",
+   "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+   "summary": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T13:00:00+00:00"
+  },
+  {
+   "id": "542fd7638eb19215",
+   "title": "Goodbye EC-256",
+   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+   "summary": "Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 74 # Comments: 45",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T12:59:39+00:00"
+  },
+  {
+   "id": "3359edddece38a18",
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 217 # Comments: 36",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T12:15:39+00:00"
+  },
+  {
+   "id": "a35d7b9d383dc881",
+   "title": "The best cars Ars Technica drove in 2026",
+   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+   "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+   "source": "Ars Technica",
+   "category": "general",
+   "published": "2026-12-31T12:00:03+00:00"
+  },
+  {
+   "id": "c6effd7a310eec97",
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion…",
+   "source": "The Verge",
+   "category": "general",
+   "published": "2026-12-31T12:00:00+00:00"
+  },
+  {
+   "id": "f457474579d2ae3d",
+   "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+   "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+   "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of…",
+   "source": "The Verge",
+   "category": "general",
+   "published": "2026-12-31T12:00:00+00:00"
+  },
+  {
+   "id": "e034a826e2776c17",
+   "title": "6 App Settings I Changed for a Better New Year",
+   "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+   "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T12:00:00+00:00"
+  },
+  {
+   "id": "30bbba0ce35d1fe2",
+   "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+   "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+   "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T11:38:47+00:00"
+  },
+  {
+   "id": "4c2d768dedc8b90f",
+   "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
+   "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+   "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T11:30:00+00:00"
+  },
+  {
+   "id": "d05651b81f6b66e5",
+   "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+   "url": "https://www.wired.com/story/best-air-purifiers/",
+   "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T11:30:00+00:00"
+  },
+  {
+   "id": "0a0d5d0501d42289",
+   "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
+   "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+   "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T11:15:00+00:00"
+  },
+  {
+   "id": "e3656806272e48cb",
+   "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+   "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+   "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T11:00:00+00:00"
+  },
+  {
+   "id": "d7cb393fc2177e98",
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T11:00:00+00:00"
+  },
+  {
+   "id": "0e6fd2612621dab3",
+   "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+   "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+   "summary": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T10:42:58+00:00"
+  },
+  {
+   "id": "6dc264716b43c599",
+   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in…",
+   "source": "MarkTechPost",
+   "category": "ia",
+   "published": "2026-12-31T10:33:17+00:00"
+  },
+  {
+   "id": "0ed5fc9d3d29c4eb",
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T10:30:00+00:00"
+  },
+  {
+   "id": "1261a4f87a9641ee",
+   "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
+   "url": "https://www.wired.com/gallery/best-travel-cameras/",
+   "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T10:15:00+00:00"
+  },
+  {
+   "id": "b261d60ae7cdc20c",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "summary": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 552 # Comments: 208",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T10:11:24+00:00"
+  },
+  {
+   "id": "a3822b2389a8f345",
+   "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+   "url": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
+   "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T10:01:00+00:00"
+  },
+  {
+   "id": "c81893538962bda8",
+   "title": "The QR Code Backlash Is Back",
+   "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+   "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+   "source": "Wired",
+   "category": "general",
+   "published": "2026-12-31T10:00:00+00:00"
+  },
+  {
+   "id": "ab9d27f1a0426a62",
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector,…",
+   "source": "MIT Technology Review",
+   "category": "general",
+   "published": "2026-12-31T10:00:00+00:00"
+  },
+  {
+   "id": "09d55d0f2fd532f9",
+   "title": "ARTEX attacks and how to stop them",
+   "url": "https://stopartex.com/ttps",
+   "summary": "Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 151 # Comments: 81",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T09:42:04+00:00"
+  },
+  {
+   "id": "30ad3e9051d1066c",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 1285 # Comments: 425",
+   "source": "Hacker News",
+   "category": "general",
+   "published": "2026-12-31T08:50:46+00:00"
+  },
+  {
+   "id": "7ac4dc65714db5a0",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases…",
+   "source": "MarkTechPost",
+   "category": "ia",
+   "published": "2026-12-31T08:32:43+00:00"
+  },
+  {
+   "id": "48f3c7af93f9dbd4",
+   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+   "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+   "summary": "The The Death Bets Act has been signed into law.",
+   "source": "Engadget",
+   "category": "general",
+   "published": "2026-12-31T05:06:20+00:00"
+  },
+  {
+   "id": "a431e1a6dc882ee9",
+   "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+   "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+   "summary": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more…",
+   "source": "9to5Mac",
+   "category": "general",
+   "published": "2026-12-31T01:04:52+00:00"
+  },
   {
    "id": "dc4c3d9e5cbc49c7",
    "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
@@ -145,6 +721,15 @@
    "source": "Hacker News",
    "category": "general",
    "published": "2026-12-30T22:47:32+00:00"
+  },
+  {
+   "id": "00784b501b576106",
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared…",
+   "source": "MarkTechPost",
+   "category": "ia",
+   "published": "2026-12-30T22:40:23+00:00"
   },
   {
    "id": "23389019f2c52179",
@@ -864,6 +1449,15 @@
    "summary": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
    "source": "Engadget",
    "category": "general",
+   "published": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "id": "5ad9c8e16bd3f669",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "ia",
    "published": "2026-12-30T00:00:00+00:00"
   },
   {
@@ -11323,1203 +11917,6 @@
    "source": "9to5Mac",
    "category": "general",
    "published": "2026-12-17T19:38:52+00:00"
-  },
-  {
-   "id": "380b6839fda921ea",
-   "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-   "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T19:36:49+00:00"
-  },
-  {
-   "id": "4dbfecb42e160048",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities…",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T19:30:32+00:00"
-  },
-  {
-   "id": "826ff95d406e8277",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "summary": "",
-   "source": "Hugging Face Blog",
-   "category": "ia",
-   "published": "2026-12-17T19:24:18+00:00"
-  },
-  {
-   "id": "d2aa08076f3d82a4",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T19:18:22+00:00"
-  },
-  {
-   "id": "655e5f1601d2c89a",
-   "title": "iOS 27.4: New features, release date, more",
-   "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
-   "summary": "iOS 27.4 is now available for developers and public beta users . The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you need to know. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T19:11:56+00:00"
-  },
-  {
-   "id": "d48b170bf9d304a4",
-   "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-   "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-   "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T19:05:41+00:00"
-  },
-  {
-   "id": "07b5efe1467fc7bb",
-   "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-   "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
-   "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T19:02:36+00:00"
-  },
-  {
-   "id": "b097f8584ac878ca",
-   "title": "Google Finance lands on iPhone with a dedicated iOS app",
-   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-   "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T19:01:29+00:00"
-  },
-  {
-   "id": "31d6cf965263295c",
-   "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-   "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T18:46:25+00:00"
-  },
-  {
-   "id": "93b78f29c8503d40",
-   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-   "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T18:42:51+00:00"
-  },
-  {
-   "id": "c21d9e3edb7c3b80",
-   "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
-   "url": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
-   "summary": "Update, December 17: The public betas are now available as well. In addition to macOS 27.4 beta 1 , Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5. Here are the details. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T18:35:20+00:00"
-  },
-  {
-   "id": "0a9f19fd3809b7c2",
-   "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
-   "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
-   "summary": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T18:34:17+00:00"
-  },
-  {
-   "id": "43560fdc0124a46f",
-   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-   "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers…",
-   "source": "MIT Technology Review",
-   "category": "general",
-   "published": "2026-12-17T18:30:17+00:00"
-  },
-  {
-   "id": "76c0668f7fa6f655",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T18:29:37+00:00"
-  },
-  {
-   "id": "9b73c2d3d6b9b0f0",
-   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T18:16:09+00:00"
-  },
-  {
-   "id": "650550891d274001",
-   "title": "Samsung revealed some techy kitchen appliances ahead of CES",
-   "url": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
-   "summary": "There's an induction cooktop that automatically detects boiling.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T18:10:59+00:00"
-  },
-  {
-   "id": "c202a2d7eca8cf87",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T18:09:35+00:00"
-  },
-  {
-   "id": "c8730a398a65be67",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T18:00:31+00:00"
-  },
-  {
-   "id": "c2548b031d4fa200",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "summary": "Claude can also now live translate a conversation with another person",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T18:00:08+00:00"
-  },
-  {
-   "id": "1c140b42597064d4",
-   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-   "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T17:57:09+00:00"
-  },
-  {
-   "id": "f4110be563fa6a85",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "summary": "",
-   "source": "Hugging Face Blog",
-   "category": "ia",
-   "published": "2026-12-17T17:52:43+00:00"
-  },
-  {
-   "id": "20d7738e2d905c63",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T17:42:57+00:00"
-  },
-  {
-   "id": "130d159fbca791b3",
-   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-   "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-   "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T17:30:00+00:00"
-  },
-  {
-   "id": "6edda8d6e3dbae9f",
-   "title": "iOS 27.3.1 could launch soon as next iPhone update",
-   "url": "https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/",
-   "summary": "Apple shipped iOS 27.3 to all users earlier this week , but a bug fix iOS 27.3.1 update could be on the way soon too. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T17:19:06+00:00"
-  },
-  {
-   "id": "cd14cc0e12af90c3",
-   "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
-   "url": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
-   "summary": "Elyx for Mac is out of beta today . The free design app from Sketch co-founders Pieter Omvlee and Emanuel Sá works with the ChatGPT or Claude subscription you already have. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T17:10:24+00:00"
-  },
-  {
-   "id": "b2935d86292ca82d",
-   "title": "Go 1.28 Release Candidate is released",
-   "url": "https://go.dev/doc/go1.28",
-   "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 14 # Comments: 3",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T17:08:18+00:00"
-  },
-  {
-   "id": "98485e87b11cdb2c",
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 49 # Comments: 11",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T17:05:34+00:00"
-  },
-  {
-   "id": "fb095e7777a609f1",
-   "title": "Caution: That typeface could be hazardous to your driving",
-   "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-   "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T17:03:13+00:00"
-  },
-  {
-   "id": "69462122689907a2",
-   "title": "The Shrinking Half-Life of an Inference Advantage",
-   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-   "summary": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 9 # Comments: 0",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T17:02:18+00:00"
-  },
-  {
-   "id": "3c1ae977ad99235d",
-   "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-   "url": "https://tasklet.ai/careers/customer-success-engineer",
-   "summary": "Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T17:00:14+00:00"
-  },
-  {
-   "id": "bf1d22588e66b2fc",
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "fbd471c91c49638b",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "813c7fa8e92ea880",
-   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "7379159793efdd5e",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "source": "OpenAI",
-   "category": "ia",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "68b223ca4c39b4c8",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "summary": "EmbeddingGemma for Biomedicine",
-   "source": "Google AI",
-   "category": "ia",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "839530fbda4853bd",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-   "source": "Google AI",
-   "category": "ia",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "9cbe9561140ae5dd",
-   "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-   "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-   "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T16:57:03+00:00"
-  },
-  {
-   "id": "35a0d762515b63d1",
-   "title": "iOS 27.3 has hidden new privacy feature, here’s how to enable it",
-   "url": "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/",
-   "summary": "iOS 27.3 launched this week with many features for iPhone users, including one change that’s easy to miss: a new privacy feature for Safari that’s off by default. Here’s how to enable it. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T16:54:25+00:00"
-  },
-  {
-   "id": "679925a0c295c4fe",
-   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-   "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T16:51:38+00:00"
-  },
-  {
-   "id": "773bfe3304b7d92f",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T16:45:43+00:00"
-  },
-  {
-   "id": "66a9c1b157ca51db",
-   "title": "Deals: All-time lows hit Google Fitbit Air and Fitbit Edge, Belkin 25W Pixel/Galaxy UltraCharge Dock $43, new Kindle, more",
-   "url": "https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/",
-   "summary": "Today’s 9to5Toys Lunch Break is headlined by some very rare discounts on Google’s 2026 Fitbit releases with the Fitbit Air and Fitbit Edge both now down at Amazon all-time low pricing – we also have even better prices on open-box units below as well. Those deals join the…",
-   "source": "9to5Google",
-   "category": "general",
-   "published": "2026-12-17T16:43:31+00:00"
-  },
-  {
-   "id": "80ce1a27b74a7526",
-   "title": "WebKit Features for Safari 27.3",
-   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-   "summary": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 36 # Comments: 18",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T16:40:27+00:00"
-  },
-  {
-   "id": "29e5d8e80cc1e7f4",
-   "title": "I Miss My Humans",
-   "url": "https://www.parand.com/i-miss-my-humans.html",
-   "summary": "Article URL: https://www.parand.com/i-miss-my-humans.html Comments URL: https://news.ycombinator.com/item?id=50938432 Points: 47 # Comments: 44",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T16:38:20+00:00"
-  },
-  {
-   "id": "4ace2d2bf1037b94",
-   "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-   "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-   "summary": "These things are showing up just about everywhere.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T16:37:24+00:00"
-  },
-  {
-   "id": "33842f6384159da6",
-   "title": "Deals: Apple Watch Series 12 $100 off, Ceramic $110 off, M5 MacBook Air $999, AirPods, more",
-   "url": "https://9to5mac.com/2026/12/17/deals-apple-watch-series-12-macbook-air-airpods/",
-   "summary": "Joining the ongoing $179 low, MacBook Neo from $629 , and Apple’s latest AirTag 2 from $19 each. Everything else awaits below. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T16:37:23+00:00"
-  },
-  {
-   "id": "76c879caa8eb9917",
-   "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-   "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-   "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T16:32:31+00:00"
-  },
-  {
-   "id": "4fee585be2888a1e",
-   "title": "US population sees sharp decline in growth as more leave country than enter",
-   "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
-   "summary": "Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo Comments URL: https://news.ycombinator.com/item?id=50938286 Points: 43 # Comments: 18",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T16:29:24+00:00"
-  },
-  {
-   "id": "ef4f3f5e1ff0d87a",
-   "title": "New details on OpenAI hardware product include release timing, software, more",
-   "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/",
-   "summary": "OpenAI is preparing to unveil its first hardware product, and a new report from The Information provides updates on release timing, design, app integration, and more. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T16:19:42+00:00"
-  },
-  {
-   "id": "8deb2902dcb79f34",
-   "title": "Spotify will let you stream imported audio files on other devices",
-   "url": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-   "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T16:14:32+00:00"
-  },
-  {
-   "id": "5fbc54ce7183a975",
-   "title": "Apple Sports gives college football fans two new reasons to open the app",
-   "url": "https://9to5mac.com/2026/12/17/apple-sports-live-weather-college-football-playoff-bracket/",
-   "summary": "Apple Sports can now tell you how hard the wind is blowing when your team lines up for a 50-yard field goal. Today’s update also adds a College Football Playoff bracket just in time for Friday night’s kickoff. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T16:10:46+00:00"
-  },
-  {
-   "id": "4f282129605c245a",
-   "title": "Mistral 5 Flash and Nano",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "summary": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 200 # Comments: 53",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T16:05:10+00:00"
-  },
-  {
-   "id": "22490f711a191aaf",
-   "title": "Eight CarPlay apps to check the weather ahead on your next road trip",
-   "url": "https://9to5mac.com/2026/12/17/weather-apps-for-carplay/",
-   "summary": "Apple’s Weather app is still missing from the CarPlay Home Screen. You can ask Siri for the forecast or add a Weather widget, but what if you want to see where it’s raining along your route? Here are eight weather apps for CarPlay, including a few that put radar on your…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T16:02:46+00:00"
-  },
-  {
-   "id": "ac77a2305e260a10",
-   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-   "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "id": "c3331be58626e865",
-   "title": "Meta Quest headsets are getting more 3D movies from Peacock",
-   "url": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
-   "summary": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "id": "a907aad359cbfbf1",
-   "title": "LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you",
-   "url": "https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/",
-   "summary": "The platform is also revamping recommendations.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "id": "bfee1190a2f5236f",
-   "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
-   "url": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
-   "summary": "Because gamers really need AI tips on demand.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T15:52:20+00:00"
-  },
-  {
-   "id": "9006d171ebc76750",
-   "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-   "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-   "summary": "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 160 # Comments: 52",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T15:52:14+00:00"
-  },
-  {
-   "id": "d94a5a114e02fb98",
-   "title": "The Halide camera app is now faster at capturing photos",
-   "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-   "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T15:50:56+00:00"
-  },
-  {
-   "id": "805d32395b3e923d",
-   "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-   "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-   "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T15:41:55+00:00"
-  },
-  {
-   "id": "ed2ff309407ae54c",
-   "title": "New Mistral Model",
-   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-   "summary": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 98 # Comments: 15",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T15:30:01+00:00"
-  },
-  {
-   "id": "729788f9dc1b147f",
-   "title": "iOS 27.3 adds new Apple Photos feature that’s an instant favorite",
-   "url": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
-   "summary": "iOS 27.3 launched this week with many new features , including a powerful Apple Photos upgrade that’s become an instant favorite for me. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T15:21:38+00:00"
-  },
-  {
-   "id": "5537250a4071b8bb",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T15:21:16+00:00"
-  },
-  {
-   "id": "8590f9f1609fcd47",
-   "title": "USB Lidar",
-   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-   "summary": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 76 # Comments: 21",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T15:17:25+00:00"
-  },
-  {
-   "id": "68b2281ef8dc9452",
-   "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-   "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T15:14:50+00:00"
-  },
-  {
-   "id": "909486badba14e0f",
-   "title": "Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 1)",
-   "url": "https://9to5mac.com/2026/12/17/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-1/",
-   "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T15:09:21+00:00"
-  },
-  {
-   "id": "883d468a91081744",
-   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 402 # Comments: 206",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T15:01:06+00:00"
-  },
-  {
-   "id": "e8db62dccb815445",
-   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-   "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T15:00:00+00:00"
-  },
-  {
-   "id": "0fefa541990cf9bd",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T15:00:00+00:00"
-  },
-  {
-   "id": "cca23cd46ed5f904",
-   "title": "Google restricts how many Search results logged-out users can see on desktop",
-   "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
-   "summary": "You may only see 30 search results for your query unless you're signed in to a Google Account.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T14:59:04+00:00"
-  },
-  {
-   "id": "bc5e14e13c7647df",
-   "title": "GTA VI had the biggest game launch in US history",
-   "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-   "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T14:54:28+00:00"
-  },
-  {
-   "id": "e3a83759ed4e0c7c",
-   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-   "summary": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 144 # Comments: 13",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T14:45:10+00:00"
-  },
-  {
-   "id": "0ce3a2b942003cf8",
-   "title": "Spotify now lets users upload and stream their own audio across devices",
-   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-   "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T14:39:21+00:00"
-  },
-  {
-   "id": "837108cf9ff089ce",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T14:30:22+00:00"
-  },
-  {
-   "id": "45a93c46fa75e239",
-   "title": "Bill C-22's passage is a generational mistake",
-   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-   "summary": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 669 # Comments: 154",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T14:24:52+00:00"
-  },
-  {
-   "id": "2dca75d021ad9234",
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "url": "https://news.ycombinator.com/item?id=50936177",
-   "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my…",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T14:24:41+00:00"
-  },
-  {
-   "id": "867f4f31e36a85c6",
-   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 148 # Comments: 53",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T14:22:02+00:00"
-  },
-  {
-   "id": "323953da40854211",
-   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-   "url": "https://news.ycombinator.com/item?id=50936068",
-   "summary": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37…",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T14:18:13+00:00"
-  },
-  {
-   "id": "747d94317bcda00b",
-   "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-   "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-   "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of…",
-   "source": "MarkTechPost",
-   "category": "ia",
-   "published": "2026-12-17T14:14:33+00:00"
-  },
-  {
-   "id": "5d5df38fbeec6711",
-   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T14:10:45+00:00"
-  },
-  {
-   "id": "d701917cc269db9e",
-   "title": "‘Accidental hacker’ took over Govee devices, could have controlled 37M of them",
-   "url": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/",
-   "summary": "The man who describes himself as an “accidental hacker” after he took control of 7,000 robocleaners while attempting to control his own vacuum cleaner with a PS5 gamepad has now found an even more alarming vulnerability in Govee smart products. Sammy Azdoufal proved the crazy…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T14:07:34+00:00"
-  },
-  {
-   "id": "5b933711807fa518",
-   "title": "The campaign to push Northstar web browser into Linux distributions",
-   "url": "https://lwn.net/Articles/1102738/",
-   "summary": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T14:06:34+00:00"
-  },
-  {
-   "id": "ced7ace1ba4820e5",
-   "title": "GTA VI has made me obsessed with virtual photography",
-   "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-   "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners,…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "id": "2f49b246372052ba",
-   "title": "Review: Motorola MA2 updates the ‘go-to’ wireless Android Auto adapter, but is it enough?",
-   "url": "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/",
-   "summary": "The concept of a wireless Android Auto adapter is pretty set in stone at this point, with plenty of options available in various form factors and price ranges. For the first couple of years, though, Motorola MA1 was the “go-to” because it was dead simple, backed by Google, and…",
-   "source": "9to5Google",
-   "category": "general",
-   "published": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "id": "9f4c5100789bebe3",
-   "title": "How to unlock dark mode in three popular iPhone apps",
-   "url": "https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/",
-   "summary": "If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has support, but the toggle is hidden. more…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "id": "9536f9f14d7960b7",
-   "title": "What artists taught us about creative tools in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "summary": "Scrolling collage of various artistic works",
-   "source": "Google AI",
-   "category": "ia",
-   "published": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "id": "80bb93e5744b40cb",
-   "title": "Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon",
-   "url": "https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/",
-   "summary": "The US Google Store has introduced last-minute deals on the Fitbit Edge and Fitbit Air that serve as their first-ever discounts. more…",
-   "source": "9to5Google",
-   "category": "general",
-   "published": "2026-12-17T13:45:55+00:00"
-  },
-  {
-   "id": "adc414a643e3d118",
-   "title": "Cybersecurity leaders are not alright",
-   "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
-   "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T13:45:00+00:00"
-  },
-  {
-   "id": "7f09d7e1cb901318",
-   "title": "Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal",
-   "url": "https://9to5mac.com/2026/12/17/apple-supplier-foxconn-gets-dragged-into-the-nvidia-chinese-chip-sale-scandal/",
-   "summary": "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over. In particular, it now seems very clear that backdoor routes were used to make illegal sales of Nvidia chips to China, and now even Apple…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T13:30:58+00:00"
-  },
-  {
-   "id": "beea060f09140f09",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T13:30:00+00:00"
-  },
-  {
-   "id": "37e40e0931d3d9fe",
-   "title": "The new Apple products and services you can expect in 2027",
-   "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-   "summary": "In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it'll be even bigger.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T13:15:00+00:00"
-  },
-  {
-   "id": "1cb39447e662d6d8",
-   "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-   "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T13:10:27+00:00"
-  },
-  {
-   "id": "70c82f5999215d57",
-   "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-   "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks…",
-   "source": "MIT Technology Review",
-   "category": "general",
-   "published": "2026-12-17T13:10:00+00:00"
-  },
-  {
-   "id": "08f2e8ddc01e4357",
-   "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-   "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-   "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay,…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T13:07:21+00:00"
-  },
-  {
-   "id": "3d8c7d738242b402",
-   "title": "Vision Pro may be dead, but I believe the tech still has a future",
-   "url": "https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future/",
-   "summary": "A report yesterday gave a very strong impression that Vision Pro as a product is dead. It appears Apple may have near-ceased manufacturing the device some time ago and is now getting close to running out of what little stock remains . Very low availability of a product that has…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T13:07:14+00:00"
-  },
-  {
-   "id": "c599312145e4e736",
-   "title": "Science Corp. is making a \"living\" brain implant",
-   "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-   "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T13:00:01+00:00"
-  },
-  {
-   "id": "81dcdeb12f4e2cec",
-   "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-   "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-   "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T13:00:00+00:00"
-  },
-  {
-   "id": "0a72ef0cdedb95e3",
-   "title": "Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar",
-   "url": "https://www.engadget.com/2347863/honor-magic9-pro-max-review/",
-   "summary": "Honor's latest flagship is a compelling device in its own right, it doesn't need to pretend to be an iPhone.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T13:00:00+00:00"
-  },
-  {
-   "id": "b0f81da11e86461e",
-   "title": "What to expect at CES 2027",
-   "url": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/",
-   "summary": "Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T13:00:00+00:00"
-  },
-  {
-   "id": "f7655a068da30dd4",
-   "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
-   "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
-   "summary": "The EU has fined TikTok $2 billion for its addictive design.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T12:45:19+00:00"
-  },
-  {
-   "id": "05cf3f94905eb7fa",
-   "title": "VPN provider Windscribe is moving out of Canada after surveillance law passes",
-   "url": "https://www.engadget.com/2349007/vpn-provider-windscribe-is-moving-out-of-canada-after-surveillance-law-passes/",
-   "summary": "Windscribe, a no-logs VPN provider, is not willing to risk the Canadian government forcing it to collect user metadata.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T12:34:21+00:00"
-  },
-  {
-   "id": "6d3cf16aec819405",
-   "title": "ESA member states approve 1% of funding required for human spaceflight program",
-   "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-   "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T12:15:24+00:00"
-  },
-  {
-   "id": "82b4cc9627bfeb53",
-   "title": "Open models had a moment this year: Here's what you need to know about them.",
-   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-   "summary": "Experts explain why open models don’t work quite like open source software.",
-   "source": "Ars Technica",
-   "category": "general",
-   "published": "2026-12-17T12:00:05+00:00"
-  },
-  {
-   "id": "1c99de99dcf44a46",
-   "title": "Tesla spent 2026 quietly quitting the car business",
-   "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-   "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots…",
-   "source": "The Verge",
-   "category": "general",
-   "published": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "id": "67fa0ea4e1d35170",
-   "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-   "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-   "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "id": "e0fa54053cd6e828",
-   "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
-   "url": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
-   "summary": "Good morning. Today I’m reading, and rereading, this gorgeous and hopeful XKCD comic about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the scathing Doomsday reviews (and happy, therefore, to have tickets for the better movie ). And,…",
-   "source": "9to5Google",
-   "category": "general",
-   "published": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "id": "55593e1f7bb01f49",
-   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-   "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T11:45:00+00:00"
-  },
-  {
-   "id": "c87e13070f4022c6",
-   "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
-   "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
-   "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T11:30:00+00:00"
-  },
-  {
-   "id": "d151b0195ef65dee",
-   "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
-   "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
-   "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T11:15:00+00:00"
-  },
-  {
-   "id": "060499324e547ab3",
-   "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
-   "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
-   "summary": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T11:07:39+00:00"
-  },
-  {
-   "id": "6b64c34184bb67f6",
-   "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-   "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
-   "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T11:00:00+00:00"
-  },
-  {
-   "id": "024c88b8d64d2a42",
-   "title": "Why is the world so worried about China’s control of rare earths?",
-   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-   "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on…",
-   "source": "MIT Technology Review",
-   "category": "general",
-   "published": "2026-12-17T11:00:00+00:00"
-  },
-  {
-   "id": "81eefd82551417ae",
-   "title": "Nothing Ear (3a) are insanely good earbuds at just $69.99 right now",
-   "url": "https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/",
-   "summary": "While prices elsewhere are sky-high and rising, the good news is that you can get an incredible pair of earbuds in a striking color for under $70 with this Nothing Ear (3a) deal. more…",
-   "source": "9to5Google",
-   "category": "general",
-   "published": "2026-12-17T10:27:43+00:00"
-  },
-  {
-   "id": "361327182c64aece",
-   "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-   "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-   "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T10:00:00+00:00"
-  },
-  {
-   "id": "ae85e8ca46ca3597",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
-   "source": "MIT Technology Review",
-   "category": "general",
-   "published": "2026-12-17T09:40:09+00:00"
-  },
-  {
-   "id": "0883dc9eba5e9318",
-   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-   "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month…",
-   "source": "MarkTechPost",
-   "category": "ia",
-   "published": "2026-12-17T09:25:17+00:00"
-  },
-  {
-   "id": "5305cc29dec7770c",
-   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-   "url": "https://news.ycombinator.com/item?id=50933107",
-   "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the…",
-   "source": "Hacker News",
-   "category": "general",
-   "published": "2026-12-17T09:18:12+00:00"
-  },
-  {
-   "id": "4abd38b20579a96c",
-   "title": "Pura Promo Codes: $20 Off December 2026",
-   "url": "https://www.wired.com/story/pura-promo-code/",
-   "summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "id": "1f6c5d858148b3bd",
-   "title": "Dermstore Coupons: 25% Off for December 2026",
-   "url": "https://www.wired.com/story/dermstore-promo-code/",
-   "summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "id": "ccc570e6e0220df4",
-   "title": "ABT Promo Codes & Discounts for December 2026",
-   "url": "https://www.wired.com/story/abt-promo-code/",
-   "summary": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
-   "source": "Wired",
-   "category": "general",
-   "published": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "id": "43bc8488a56b5637",
-   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-   "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a…",
-   "source": "MarkTechPost",
-   "category": "ia",
-   "published": "2026-12-17T05:25:14+00:00"
-  },
-  {
-   "id": "1602d01abd2f81da",
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T04:53:24+00:00"
-  },
-  {
-   "id": "79402564d2b4c459",
-   "title": "US Senate approves ban on cars made by Chinese automakers",
-   "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
-   "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T03:41:54+00:00"
-  },
-  {
-   "id": "1e5f1687cb0d36f4",
-   "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-   "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-   "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared…",
-   "source": "MarkTechPost",
-   "category": "ia",
-   "published": "2026-12-17T02:26:09+00:00"
-  },
-  {
-   "id": "46822bbb613e5625",
-   "title": "The Justice Department was targeted in an AI-powered cyberattack",
-   "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-   "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T01:39:32+00:00"
-  },
-  {
-   "id": "fee296bf719f510a",
-   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-   "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-   "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T01:25:21+00:00"
-  },
-  {
-   "id": "624cc6e8f0812054",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T01:09:22+00:00"
-  },
-  {
-   "id": "3a470a77fb9149c1",
-   "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-   "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-   "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal…",
-   "source": "MarkTechPost",
-   "category": "ia",
-   "published": "2026-12-17T01:08:19+00:00"
-  },
-  {
-   "id": "5d5f694a882697b1",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-   "source": "TechCrunch",
-   "category": "general",
-   "published": "2026-12-17T00:21:58+00:00"
-  },
-  {
-   "id": "55f179308b66dd86",
-   "title": "Muse can now create and edit longer videos",
-   "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
-   "summary": "The AI agent's image generation tools have also gotten an upgrade.",
-   "source": "Engadget",
-   "category": "general",
-   "published": "2026-12-17T00:09:42+00:00"
-  },
-  {
-   "id": "e7c3e8de1e059c1a",
-   "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
-   "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
-   "summary": "If you subscribe to Apple One , you’re already paying for Apple Arcade . What you might not realize is that even the Individual plan lets you share Apple Arcade with up to five other family members. So what should you play? We’ve rounded up all 297 Apple Arcade games in the US…",
-   "source": "9to5Mac",
-   "category": "general",
-   "published": "2026-12-17T00:09:01+00:00"
-  },
-  {
-   "id": "2521eacaea280db2",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "summary": "",
-   "source": "Hugging Face Blog",
-   "category": "ia",
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "id": "824bc9422260b81c",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "summary": "",
-   "source": "Hugging Face Blog",
-   "category": "ia",
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "id": "3bf7f4bcfffbb288",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "source": "OpenAI",
-   "category": "ia",
-   "published": "2026-12-17T00:00:00+00:00"
   }
  ]
 }
